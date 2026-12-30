@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0066-plus-one) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
 | ------- |
@@ -110,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
